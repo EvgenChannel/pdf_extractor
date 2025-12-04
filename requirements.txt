@@ -1,0 +1,3 @@
+tkinter
+pypdf
+tkinterdnd2
